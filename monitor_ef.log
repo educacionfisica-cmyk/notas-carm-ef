@@ -17305,3 +17305,14 @@
 [20:42:53] INFO:   ✅ Sin novedades
 [20:42:53] INFO:   🌐 Dashboard → /home/runner/work/notas-carm-ef/notas-carm-ef/docs/index.html
 [20:42:53] INFO: ✅ Completado.
+[01:37:35] INFO: 🤖 GitHub Actions.
+[01:37:35] INFO: Publicaciones conocidas: 381
+[01:37:35] INFO: Email: configurado
+[01:37:35] INFO: 
+── Barrido #1 (01:37:35) ──
+[01:37:35] INFO: 🚀 Barrido EF CARM...
+[01:37:36] ERROR: ❌ Error en barrido: 403 Client Error: Forbidden for url: https://servicios.educarm.es/admin/index2.php?aplicacion=PUBLICACIONES_TRIBUNALES&module=publicacionesTribunales&action=ajaxOpcionesEspecialidad
+[01:37:36] INFO:   Total encontradas: 0
+[01:37:36] INFO:   ✅ Sin novedades
+[01:37:36] INFO:   🌐 Dashboard → /home/runner/work/notas-carm-ef/notas-carm-ef/docs/index.html
+[01:37:36] INFO: ✅ Completado.
